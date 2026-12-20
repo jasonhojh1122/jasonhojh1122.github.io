@@ -1,14 +1,14 @@
 {
   "meta": {
     "steamId": "76561198197156026",
-    "generatedAt": "2026-12-19T19:00:27.058Z",
-    "gameCount": 423,
+    "generatedAt": "2026-12-20T19:00:27.425Z",
+    "gameCount": 424,
     "profile": {
       "personaName": "DeithZireael",
       "avatarUrl": "https://avatars.steamstatic.com/f3f21ec42942f057fffc7c5a391d0fb982baa769_full.jpg",
       "level": 43,
-      "xp": 11631,
-      "xpNeededToLevelUp": 369
+      "xp": 11638,
+      "xpNeededToLevelUp": 362
     }
   },
   "games": [
@@ -377,6 +377,49 @@
       "achievements": {
         "total": 52,
         "unlocked": 0
+      }
+    },
+    {
+      "appid": 21690,
+      "name": "Resident Evil 5",
+      "playtimeForever": 600,
+      "playtime2Weeks": 0,
+      "lastPlayed": 1790608932,
+      "imgIconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/21690/26108f5caff3638c9f522dd79ee84a12761f373a.jpg",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/header.jpg",
+      "shortDescription": "This game is a port of the Games for Windows - Live version that was released in 2009. If you buy the Untold Stories Bundle here on Steam, it will be the same as upgrading to Resident Evil 5 Gold Edition.",
+      "genres": [
+        "Action Games",
+        "Action",
+        "Adventure"
+      ],
+      "tags": [
+        "Co-op",
+        "Action",
+        "Zombies",
+        "Co-op Campaign",
+        "Online Co-Op",
+        "Horror",
+        "Third-Person Shooter",
+        "Multiplayer",
+        "Adventure",
+        "Local Co-Op",
+        "Third Person",
+        "Survival Horror",
+        "Shooter",
+        "Singleplayer",
+        "Split Screen",
+        "Female Protagonist",
+        "Quick-Time Events",
+        "Gore",
+        "Survival",
+        "Atmospheric"
+      ],
+      "releaseDate": "15 Sep, 2009",
+      "developer": "Capcom",
+      "achievements": {
+        "total": 70,
+        "unlocked": 24
       }
     },
     {
@@ -16952,6 +16995,50 @@
       "achievements": null
     },
     {
+      "appid": 3527290,
+      "name": "PEAK",
+      "playtimeForever": 92,
+      "playtime2Weeks": 0,
+      "lastPlayed": 1790692781,
+      "imgIconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3527290/b3a992fd5991bd2f4c956d58e062b0ce2988d6cd.jpg",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/31bac6b2eccf09b368f5e95ce510bae2baf3cfcd/header.jpg",
+      "shortDescription": "PEAK is a co-op climbing game where the slightest mistake can spell your doom. Either solo or as a group of lost nature scouts, your only hope of rescue from a mysterious island is to scale the mountain at its center. Do you have what it takes to reach the PEAK?",
+      "genres": [
+        "Indie Games",
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "tags": [
+        "Multiplayer",
+        "Online Co-Op",
+        "Co-op",
+        "Adventure",
+        "Physics",
+        "Exploration",
+        "First-Person",
+        "Comedy",
+        "3D",
+        "Procedural Generation",
+        "Atmospheric",
+        "Action Roguelike",
+        "Character Customization",
+        "Action",
+        "Time Management",
+        "Platformer",
+        "Horror",
+        "Mystery",
+        "Survival Horror",
+        "Investigation"
+      ],
+      "releaseDate": "16 Jun, 2025",
+      "developer": "Team PEAK",
+      "achievements": {
+        "total": 64,
+        "unlocked": 1
+      }
+    },
+    {
       "appid": 3528450,
       "name": "Sweet Home",
       "playtimeForever": 0,
@@ -17248,45 +17335,6 @@
       "achievements": null
     },
     {
-      "appid": 4210280,
-      "name": "Titanium Court Demo",
-      "playtimeForever": 36,
-      "playtime2Weeks": 0,
-      "lastPlayed": 1791905427,
-      "imgIconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4210280/145fa46eec2dd390d85309f7fd72cf897dbc17a9.jpg",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2364580/e7bc5cb46a5594994b821d92b475ca6327ee11d6/header.jpg",
-      "shortDescription": "A critically-acclaimed surreal masterpiece. This is how AP Thomson would describe Titanium Court if not for the curse he bears as punishment for his hubris. Instead he can only use the crudest of terms and so he describes Titanium Court as &quot;a clever ploy to trick gamers into reading my book.&quot; Yuck!",
-      "genres": [
-        "Strategy Games",
-        "Strategy"
-      ],
-      "tags": [
-        "Surreal",
-        "Funny",
-        "Match 3",
-        "Tower Defense",
-        "Strategy",
-        "Turn-Based Tactics",
-        "Roguelite",
-        "Tactical RPG",
-        "Auto Battler",
-        "Puzzle",
-        "Singleplayer",
-        "Narrative",
-        "Story Rich",
-        "Comedy",
-        "Resource Management",
-        "Philosophical",
-        "Tactical",
-        "Baseball",
-        "Magic",
-        "Combat"
-      ],
-      "releaseDate": "23 Apr, 2026",
-      "developer": "AP Thomson",
-      "achievements": null
-    },
-    {
       "appid": 4374500,
       "name": "The Caribou Trail Demo",
       "playtimeForever": 11,
@@ -17450,6 +17498,48 @@
       "releaseDate": "17 Sep, 2026",
       "developer": "Saber Interactive",
       "achievements": null
+    },
+    {
+      "appid": 341800,
+      "name": "Keep Talking and Nobody Explodes",
+      "playtimeForever": 126,
+      "playtime2Weeks": 126,
+      "lastPlayed": 1797777514,
+      "imgIconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/341800/932d3af4bd34d38ac47cf47dd0ea1ed624d242e4.jpg",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/341800/header.jpg",
+      "shortDescription": "Find yourself trapped alone in a room with a ticking time bomb. Your friends have the manual to defuse it, but they can't see the bomb, so you're going to have to talk it out – fast!",
+      "genres": [
+        "Indie Games",
+        "Indie"
+      ],
+      "tags": [
+        "Co-op",
+        "Puzzle",
+        "Local Multiplayer",
+        "Party Game",
+        "Board Game",
+        "Local Co-Op",
+        "Multiplayer",
+        "Party",
+        "VR",
+        "Difficult",
+        "Casual",
+        "Team-Based",
+        "Indie",
+        "Family Friendly",
+        "Funny",
+        "Asymmetric VR",
+        "Moddable",
+        "Simulation",
+        "Procedural Generation",
+        "Strategy"
+      ],
+      "releaseDate": "8 Oct, 2015",
+      "developer": "Steel Crate Games",
+      "achievements": {
+        "total": 10,
+        "unlocked": 3
+      }
     },
     {
       "appid": 3065030,
@@ -17675,6 +17765,45 @@
       }
     },
     {
+      "appid": 4210280,
+      "name": "Titanium Court Demo",
+      "playtimeForever": 36,
+      "playtime2Weeks": 0,
+      "lastPlayed": 1791905427,
+      "imgIconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4210280/145fa46eec2dd390d85309f7fd72cf897dbc17a9.jpg",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2364580/e7bc5cb46a5594994b821d92b475ca6327ee11d6/header.jpg",
+      "shortDescription": "A critically-acclaimed surreal masterpiece. This is how AP Thomson would describe Titanium Court if not for the curse he bears as punishment for his hubris. Instead he can only use the crudest of terms and so he describes Titanium Court as &quot;a clever ploy to trick gamers into reading my book.&quot; Yuck!",
+      "genres": [
+        "Strategy Games",
+        "Strategy"
+      ],
+      "tags": [
+        "Surreal",
+        "Funny",
+        "Match 3",
+        "Tower Defense",
+        "Strategy",
+        "Turn-Based Tactics",
+        "Roguelite",
+        "Tactical RPG",
+        "Auto Battler",
+        "Puzzle",
+        "Narrative",
+        "Singleplayer",
+        "Story Rich",
+        "Comedy",
+        "Resource Management",
+        "Philosophical",
+        "Tactical",
+        "Baseball",
+        "Magic",
+        "Combat"
+      ],
+      "releaseDate": "23 Apr, 2026",
+      "developer": "AP Thomson",
+      "achievements": null
+    },
+    {
       "appid": 292030,
       "name": "The Witcher 3: Wild Hunt — Remastered",
       "playtimeForever": 10021,
@@ -17803,93 +17932,6 @@
       "achievements": {
         "total": 31,
         "unlocked": 20
-      }
-    },
-    {
-      "appid": 3527290,
-      "name": "PEAK",
-      "playtimeForever": 92,
-      "playtime2Weeks": 0,
-      "lastPlayed": 1790692781,
-      "imgIconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3527290/b3a992fd5991bd2f4c956d58e062b0ce2988d6cd.jpg",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/31bac6b2eccf09b368f5e95ce510bae2baf3cfcd/header.jpg",
-      "shortDescription": "PEAK is a co-op climbing game where the slightest mistake can spell your doom. Either solo or as a group of lost nature scouts, your only hope of rescue from a mysterious island is to scale the mountain at its center. Do you have what it takes to reach the PEAK?",
-      "genres": [
-        "Indie Games",
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "tags": [
-        "Multiplayer",
-        "Online Co-Op",
-        "Co-op",
-        "Adventure",
-        "Physics",
-        "Exploration",
-        "First-Person",
-        "Comedy",
-        "3D",
-        "Procedural Generation",
-        "Atmospheric",
-        "Action Roguelike",
-        "Character Customization",
-        "Action",
-        "Time Management",
-        "Platformer",
-        "Horror",
-        "Mystery",
-        "Survival Horror",
-        "Investigation"
-      ],
-      "releaseDate": "16 Jun, 2025",
-      "developer": "Team PEAK",
-      "achievements": {
-        "total": 64,
-        "unlocked": 1
-      }
-    },
-    {
-      "appid": 21690,
-      "name": "Resident Evil 5",
-      "playtimeForever": 600,
-      "playtime2Weeks": 0,
-      "lastPlayed": 1790608932,
-      "imgIconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/21690/26108f5caff3638c9f522dd79ee84a12761f373a.jpg",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/header.jpg",
-      "shortDescription": "This game is a port of the Games for Windows - Live version that was released in 2009. If you buy the Untold Stories Bundle here on Steam, it will be the same as upgrading to Resident Evil 5 Gold Edition.",
-      "genres": [
-        "Action Games",
-        "Action",
-        "Adventure"
-      ],
-      "tags": [
-        "Co-op",
-        "Action",
-        "Zombies",
-        "Co-op Campaign",
-        "Online Co-Op",
-        "Horror",
-        "Third-Person Shooter",
-        "Multiplayer",
-        "Adventure",
-        "Local Co-Op",
-        "Third Person",
-        "Survival Horror",
-        "Shooter",
-        "Singleplayer",
-        "Split Screen",
-        "Female Protagonist",
-        "Quick-Time Events",
-        "Gore",
-        "Survival",
-        "Atmospheric"
-      ],
-      "releaseDate": "15 Sep, 2009",
-      "developer": "Capcom",
-      "achievements": {
-        "total": 70,
-        "unlocked": 24
       }
     }
   ]
