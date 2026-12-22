@@ -1,7 +1,7 @@
 {
   "meta": {
     "steamId": "76561198197156026",
-    "generatedAt": "2026-12-21T19:00:26.457Z",
+    "generatedAt": "2026-12-22T19:00:24.165Z",
     "gameCount": 424,
     "profile": {
       "personaName": "DeithZireael",
@@ -17502,9 +17502,9 @@
     {
       "appid": 341800,
       "name": "Keep Talking and Nobody Explodes",
-      "playtimeForever": 126,
-      "playtime2Weeks": 126,
-      "lastPlayed": 1797777514,
+      "playtimeForever": 178,
+      "playtime2Weeks": 178,
+      "lastPlayed": 1797948621,
       "imgIconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/341800/932d3af4bd34d38ac47cf47dd0ea1ed624d242e4.jpg",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/341800/header.jpg",
       "shortDescription": "Find yourself trapped alone in a room with a ticking time bomb. Your friends have the manual to defuse it, but they can't see the bomb, so you're going to have to talk it out – fast!",
@@ -17538,7 +17538,7 @@
       "developer": "Steel Crate Games",
       "achievements": {
         "total": 10,
-        "unlocked": 3
+        "unlocked": 4
       }
     },
     {
